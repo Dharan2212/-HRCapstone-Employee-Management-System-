@@ -1,12 +1,10 @@
 # -HRCapstone-Employee-Management-System-
 Java + Spring Boot + Hibernate | React / Thymeleaf | MySQL / PostgreSQL / Docker
 
-Developed a Task Management web application using React and Redux Toolkit to showcase expertise in front-end development and state management.
+Architected an enterprise-level Employee Management System using Java, Spring Boot, and Hibernate.
 
-Implemented CRUD operations (Create, Read, Update, Delete) for tasks and integrated features like marking tasks as complete and filtering by status.
+Created a secure RESTful API and implemented role-based access control (Admin/User) using Spring Security.
 
-Ensured data persistence by leveraging localStorage to save tasks, providing a seamless user experience.
+Managed persistence and complex schema using Hibernate ORM connected to a MySQL/PostgreSQL database.
 
-Wrote comprehensive unit tests for Redux reducers and React components using Jest and React Testing Library, achieving high test coverage and ensuring code reliability.
-
-Utilized TypeScript to build a robust, type-safe codebase and deployed the application on Vercel for public access.
+Utilized Docker to containerize the application, ensuring environment portability and local consistency.

@@ -1,4 +1,4 @@
-# -HRCapstone-Employee-Management-System-
+# HRCapstone-Employee-Management-System-
 Java + Spring Boot + Hibernate | React / Thymeleaf | MySQL / PostgreSQL / Docker
 
 Architected an enterprise-level Employee Management System using Java, Spring Boot, and Hibernate.
